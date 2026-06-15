@@ -1,0 +1,8 @@
+# Build directories
+build/
+
+# Project directories
+.github/
+
+# IDE and config files
+.vscode/
